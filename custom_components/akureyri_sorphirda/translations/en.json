@@ -1,0 +1,46 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Akureyri Sorphirða",
+        "description": "Choose the two zones. Notifications are optional.",
+        "data": {
+          "sorp": "Mixed waste and food waste zone",
+          "endurvinnsla": "Paper and plastic zone",
+          "notify_service": "Notification action",
+          "notify_today": "Notify on first collection day",
+          "notify_tomorrow": "Notify the day before",
+          "today_time": "Collection-day time",
+          "tomorrow_time": "Previous-day time"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Already configured."
+    },
+    "error": {
+      "invalid_zone": "Invalid zone",
+      "invalid_time": "Invalid time"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Akureyri Sorphirða",
+        "data": {
+          "sorp": "Mixed waste and food waste zone",
+          "endurvinnsla": "Paper and plastic zone",
+          "notify_service": "Notification action",
+          "notify_today": "Notify on first collection day",
+          "notify_tomorrow": "Notify the day before",
+          "today_time": "Collection-day time",
+          "tomorrow_time": "Previous-day time"
+        }
+      }
+    },
+    "error": {
+      "invalid_zone": "Invalid zone",
+      "invalid_time": "Invalid time"
+    }
+  }
+}
