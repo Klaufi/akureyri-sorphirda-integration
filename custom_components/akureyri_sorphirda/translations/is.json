@@ -3,7 +3,12 @@
     "step": {
       "user": {
         "title": "Akureyri Sorphirða",
-        "description": "Veldu bæði svæði samkvæmt kortum Terra. Tilkynningar eru valfrjálsar.",
+        "data": {
+          "municipality": "Sveitarfélag"
+        }
+      },
+      "settings": {
+        "title": "Akureyri Sorphirða",
         "data": {
           "sorp": "Blandaður úrgangur og matarleifar",
           "endurvinnsla": "Pappír og plast",
@@ -11,7 +16,8 @@
           "notify_today": "Tilkynna á upphafsdegi",
           "notify_tomorrow": "Tilkynna kvöldið áður",
           "today_time": "Tími á upphafsdegi",
-          "tomorrow_time": "Tími daginn áður"
+          "tomorrow_time": "Tími daginn áður",
+          "neighborhood": "Hverfi eða svæði"
         }
       }
     },
@@ -28,13 +34,20 @@
       "init": {
         "title": "Akureyri Sorphirða",
         "data": {
+          "municipality": "Sveitarfélag"
+        }
+      },
+      "settings": {
+        "title": "Akureyri Sorphirða",
+        "data": {
           "sorp": "Blandaður úrgangur og matarleifar",
           "endurvinnsla": "Pappír og plast",
           "notify_service": "Tilkynningatæki",
           "notify_today": "Tilkynna á upphafsdegi",
           "notify_tomorrow": "Tilkynna kvöldið áður",
           "today_time": "Tími á upphafsdegi",
-          "tomorrow_time": "Tími daginn áður"
+          "tomorrow_time": "Tími daginn áður",
+          "neighborhood": "Hverfi eða svæði"
         }
       }
     },

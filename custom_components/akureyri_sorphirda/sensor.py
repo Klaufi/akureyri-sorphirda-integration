@@ -21,7 +21,7 @@ class ScheduleSensor(WasteEntity, SensorEntity):
 
     @property
     def extra_state_attributes(self):
-        return {"akureyri_sorphirda_data": True, "year": self.data["year"], "valid_from":self.data["valid_from"], "valid_until":self.data["valid_until"], "selected": {g:self.settings[g] for g in GROUPS}, "schedule":self.data["schedule"], "areas":self.data["areas"], "zones":ZONES}
+        return {"akureyri_sorphirda_data": True, "municipality": self.settings.get("municipality", "akureyri"), "neighborhood": self.settings.get("neighborhood"), "year": self.data["year"], "valid_from":self.data["valid_from"], "valid_until":self.data["valid_until"], "selected": {g:self.settings[g] for g in GROUPS}, "schedule":self.data["schedule"], "areas":self.data["areas"], "zones":ZONES}
 
 class NextSensor(WasteEntity, SensorEntity):
     def __init__(self, entry, runtime, group, kind):
