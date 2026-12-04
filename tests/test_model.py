@@ -41,4 +41,22 @@ class ModelTests(unittest.TestCase):
         self.assertEqual(m.due(d,s,date(2026,12,13),1)[0][0],'sorp')
         self.assertEqual(m.due(d,s,date(2026,12,17),0)[0][0],'endurvinnsla')
         self.assertEqual(m.due(d,s,date(2026,12,21),0),[])
+
+    def test_municipality_selection_does_not_infer_a_route(self):
+        data = m.load_data()
+        settings = {"sorp": "gult", "endurvinnsla": "gult"}
+        self.assertEqual(m.municipality_data(data, settings), (data, settings))
+        for municipality, neighborhood in (
+            ("horgarsveit", "lonsbakki"),
+            ("horgarsveit", "hjalteyri"),
+            ("eyjafjardarsveit", "olduhverfi"),
+        ):
+            regional, selected = m.municipality_data(
+                data, {**settings, "municipality": municipality, "neighborhood": neighborhood}
+            )
+            self.assertEqual(selected["neighborhood"], neighborhood)
+            self.assertEqual(selected["sorp"], "sameiginlegt")
+            self.assertFalse(m.due(regional, selected, date(2027, 1, 4), 0))
+            self.assertIsNone(m.next_window(regional, "sorp", selected["sorp"], date(2027, 1, 4)))
+
 if __name__=='__main__':unittest.main()

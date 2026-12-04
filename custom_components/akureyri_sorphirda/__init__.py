@@ -6,7 +6,7 @@ from homeassistant.helpers.dispatcher import async_dispatcher_send
 from homeassistant.helpers.event import async_track_time_change
 from homeassistant.util import dt as dt_util
 from .const import DOMAIN, DEFAULTS, GROUP_NAMES
-from .model import load_data, due
+from .model import load_data, due, municipality_data
 
 _LOGGER = logging.getLogger(__name__)
 PLATFORMS = [Platform.SENSOR, Platform.BINARY_SENSOR, Platform.CALENDAR]
@@ -14,6 +14,7 @@ PLATFORMS = [Platform.SENSOR, Platform.BINARY_SENSOR, Platform.CALENDAR]
 async def async_setup_entry(hass, entry):
     data = await hass.async_add_executor_job(load_data)
     settings = {**DEFAULTS, **entry.data, **entry.options}
+    data, settings = municipality_data(data, settings)
     runtime = {"data": data, "settings": settings, "signal": f"{DOMAIN}_{entry.entry_id}"}
     hass.data.setdefault(DOMAIN, {})[entry.entry_id] = runtime
 
