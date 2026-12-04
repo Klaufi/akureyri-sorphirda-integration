@@ -1,3 +1,7 @@
+# v3.1.2
+
+- Styttri leiðbeiningar um uppsetningu, svæðaval, dagatal og tilkynningar.
+
 # v3.1.1
 
 - Ruslatunnutákn fylgir samþættingunni fyrir Home Assistant 2026.3 og nýrra. Birting í eldri HACS-listanum getur áfram verið með staðgengilstákni.
