@@ -1,0 +1,11 @@
+{
+  "domain": "akureyri_sorphirda",
+  "name": "Akureyri Sorphirða",
+  "version": "2.0.0",
+  "config_flow": true,
+  "documentation": "https://www.terra.is/um-terra/mottokustodvar/akureyri",
+  "codeowners": [],
+  "iot_class": "local_polling",
+  "integration_type": "service",
+  "requirements": []
+}

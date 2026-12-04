@@ -1,0 +1,46 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Akureyri Sorphirða",
+        "description": "Veldu bæði svæði samkvæmt kortum Terra. Tilkynningar eru valfrjálsar.",
+        "data": {
+          "sorp": "Blandaður úrgangur og matarleifar",
+          "endurvinnsla": "Pappír og plast",
+          "notify_service": "Tilkynningatæki",
+          "notify_today": "Tilkynna á upphafsdegi",
+          "notify_tomorrow": "Tilkynna kvöldið áður",
+          "today_time": "Tími á upphafsdegi",
+          "tomorrow_time": "Tími daginn áður"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Integration er þegar uppsett."
+    },
+    "error": {
+      "invalid_zone": "Ógilt svæði",
+      "invalid_time": "Ógildur tími"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Akureyri Sorphirða",
+        "data": {
+          "sorp": "Blandaður úrgangur og matarleifar",
+          "endurvinnsla": "Pappír og plast",
+          "notify_service": "Tilkynningatæki",
+          "notify_today": "Tilkynna á upphafsdegi",
+          "notify_tomorrow": "Tilkynna kvöldið áður",
+          "today_time": "Tími á upphafsdegi",
+          "tomorrow_time": "Tími daginn áður"
+        }
+      }
+    },
+    "error": {
+      "invalid_zone": "Ógilt svæði",
+      "invalid_time": "Ógildur tími"
+    }
+  }
+}

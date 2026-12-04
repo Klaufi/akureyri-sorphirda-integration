@@ -1,0 +1,37 @@
+blueprint:
+  name: Akureyri Sorphirða – tilkynningar, ljós og aðgerðir
+  description: >-
+    Keyrir valdar aðgerðir einu sinni á tilteknum tíma ef einhver valinn
+    sorphirðuskynjari er virkur. Veldu "tæming hefst í dag" eða "tæming hefst á morgun"
+    til að forðast endurtekningar innan margra daga tímabils.
+  domain: automation
+  input:
+    collection_sensors:
+      name: Sorphirðuskynjarar
+      description: Veldu einn eða fleiri binary sensors frá integration-inu.
+      selector:
+        entity:
+          filter:
+            - integration: akureyri_sorphirda
+              domain: binary_sensor
+          multiple: true
+    reminder_time:
+      name: Tími
+      default: '07:00:00'
+      selector:
+        time: {}
+    collection_actions:
+      name: Aðgerðir
+      description: Veldu ljós, tilkynningar, hátalara eða aðrar Home Assistant aðgerðir.
+      selector:
+        action: {}
+mode: single
+variables:
+  collection_sensors: !input collection_sensors
+triggers:
+  - trigger: time
+    at: !input reminder_time
+conditions:
+  - condition: template
+    value_template: "{{ expand(collection_sensors) | selectattr('state', 'eq', 'on') | list | count > 0 }}"
+actions: !input collection_actions

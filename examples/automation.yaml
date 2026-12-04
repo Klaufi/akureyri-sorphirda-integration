@@ -1,0 +1,16 @@
+# Dæmi — skiptu sensor og light entity ID út fyrir þín eigin.
+alias: Sorphirða – kveikja á ljósi
+triggers:
+  - trigger: time
+    at: '07:00:00'
+conditions:
+  - condition: state
+    entity_id: binary_sensor.akureyri_sorphirda_sorp_hefst_i_dag
+    state: 'on'
+actions:
+  - action: light.turn_on
+    target:
+      entity_id: light.eldhus
+    data:
+      rgb_color: [35, 131, 76]
+mode: single

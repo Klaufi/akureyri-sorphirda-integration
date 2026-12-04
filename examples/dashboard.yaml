@@ -1,0 +1,8 @@
+# Dæmi: veldu raunveruleg entity ID úr HA.
+type: calendar
+initial_view: dayGridMonth
+entities:
+  - calendar.akureyri_sorphirda_blandadur_urgangur
+  - calendar.akureyri_sorphirda_matarleifar
+  - calendar.akureyri_sorphirda_pappir_og_pappi
+  - calendar.akureyri_sorphirda_plastumbudir
